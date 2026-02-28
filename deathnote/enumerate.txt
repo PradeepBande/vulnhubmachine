@@ -1,0 +1,71 @@
+_______________________________________________________________
+         __          _______   _____
+         \ \        / /  __ \ / ____|
+          \ \  /\  / /| |__) | (___   ___  __ _ _ __ ®
+           \ \/  \/ / |  ___/ \___ \ / __|/ _` | '_ \
+            \  /\  /  | |     ____) | (__| (_| | | | |
+             \/  \/   |_|    |_____/ \___|\__,_|_| |_|
+
+         WordPress Security Scanner by the WPScan Team
+                         Version 3.8.28
+       Sponsored by Automattic - https://automattic.com/
+       @_WPScan_, @ethicalhack3r, @erwan_lr, @firefart
+_______________________________________________________________
+
+[32m[+][0m URL: http://deathnote.vuln/wordpress/wp-login.php/ [192.168.56.114]
+[32m[+][0m Started: Mon Aug 25 23:52:26 2025
+
+Interesting Finding(s):
+
+[32m[+][0m Headers
+ | Interesting Entry: Server: Apache/2.4.38 (Debian)
+ | Found By: Headers (Passive Detection)
+ | Confidence: 100%
+
+[32m[+][0m WordPress readme found: http://deathnote.vuln/wordpress/wp-login.php/readme.html
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 100%
+
+[32m[+][0m This site seems to be a multisite
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 100%
+ | Reference: http://codex.wordpress.org/Glossary#Multisite
+
+[32m[+][0m The external WP-Cron seems to be enabled: http://deathnote.vuln/wordpress/wp-login.php/wp-cron.php
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 60%
+ | References:
+ |  - https://www.iplocation.net/defend-wordpress-from-ddos
+ |  - https://github.com/wpscanteam/wpscan/issues/1299
+
+[32m[+][0m WordPress version 5.8 identified (Insecure, released on 2021-07-20).
+ | Found By: Most Common Wp Includes Query Parameter In Homepage (Passive Detection)
+ |  - http://deathnote.vuln/wordpress/wp-includes/css/dashicons.min.css?ver=5.8
+ | Confirmed By:
+ |  Common Wp Includes Query Parameter In Homepage (Passive Detection)
+ |   - http://deathnote.vuln/wordpress/wp-includes/css/buttons.min.css?ver=5.8
+ |   - http://deathnote.vuln/wordpress/wp-includes/js/wp-util.min.js?ver=5.8
+ |  Query Parameter In Install Page (Aggressive Detection)
+ |   - http://deathnote.vuln/wordpress/wp-includes/css/dashicons.min.css?ver=5.8
+ |   - http://deathnote.vuln/wordpress/wp-includes/css/buttons.min.css?ver=5.8
+ |   - http://deathnote.vuln/wordpress/wp-admin/css/forms.min.css?ver=5.8
+ |   - http://deathnote.vuln/wordpress/wp-admin/css/l10n.min.css?ver=5.8
+
+[34m[i][0m The main theme could not be detected.
+
+
+[34m[i][0m No plugins Found.
+
+
+[34m[i][0m No Config Backups Found.
+
+[33m[!][0m No WPScan API Token given, as a result vulnerability data has not been output.
+[33m[!][0m You can get a free API token with 25 daily requests by registering at https://wpscan.com/register
+
+[32m[+][0m Finished: Mon Aug 25 23:52:29 2025
+[32m[+][0m Requests Done: 139
+[32m[+][0m Cached Requests: 183
+[32m[+][0m Data Sent: 41.326 KB
+[32m[+][0m Data Received: 57.021 KB
+[32m[+][0m Memory used: 263.641 MB
+[32m[+][0m Elapsed time: 00:00:03

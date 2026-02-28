@@ -1,0 +1,58 @@
+┌──(kali㉿kali)-[~/oscp/FunboxGaoKao]
+└─$ ftp 192.168.56.119
+Connected to 192.168.56.119.
+220 ProFTPD 1.3.5e Server (Debian) [::ffff:192.168.56.119]
+Name (192.168.56.119:kali): anonymous
+331 Anonymous login ok, send your complete email address as your password
+Password: 
+230-Welcome, archive user anonymous@192.168.56.106 !
+230-
+230-The local time is: Tue Aug 26 16:59:37 2025
+230-
+230-This is an experimental FTP server.  If you have any unusual problems,
+230-please report them via e-mail to <sky@funbox9>.
+230-
+230 Anonymous access granted, restrictions apply
+Remote system type is UNIX.
+Using binary mode to transfer files.
+ftp> ls
+229 Entering Extended Passive Mode (|||1699|)
+150 Opening ASCII mode data connection for file list
+-rw-r--r--   1 ftp      ftp           169 Jun  5  2021 welcome.msg
+226 Transfer complete
+ftp> mget welcome.msg
+mget welcome.msg [anpqy?]? y
+229 Entering Extended Passive Mode (|||44274|)
+150 Opening BINARY mode data connection for welcome.msg (169 bytes)
+100% |*****************************************************|   169        3.50 MiB/s    00:00 ETA
+226 Transfer complete
+169 bytes received in 00:00 (56.87 KiB/s)
+ftp> pwd
+Remote directory: /
+ftp> cd hme
+550 hme: No such file or directory
+ftp> cd home
+550 home: No such file or directory
+ftp> ls
+229 Entering Extended Passive Mode (|||65484|)
+150 Opening ASCII mode data connection for file list
+-rw-r--r--   1 ftp      ftp           169 Jun  5  2021 welcome.msg
+226 Transfer complete
+ftp> mget *
+mget welcome.msg [anpqy?]? y
+229 Entering Extended Passive Mode (|||2311|)
+150 Opening BINARY mode data connection for welcome.msg (169 bytes)
+100% |*****************************************************|   169        5.75 MiB/s    00:00 ETA
+226 Transfer complete
+169 bytes received in 00:00 (319.22 KiB/s)
+ftp> ls -a
+229 Entering Extended Passive Mode (|||40651|)
+150 Opening ASCII mode data connection for file list
+drwxr-xr-x   2 ftp      ftp          4096 Jun  5  2021 .
+drwxr-xr-x   2 ftp      ftp          4096 Jun  5  2021 ..
+-rw-r--r--   1 ftp      ftp           169 Jun  5  2021 welcome.msg
+226 Transfer complete
+ftp> bye
+421 No transfer timeout (600 seconds): closing control connection
+                                                                                                  
+

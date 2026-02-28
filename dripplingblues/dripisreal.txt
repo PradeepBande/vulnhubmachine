@@ -1,0 +1,11 @@
+hello dear hacker wannabe,
+
+go for this lyrics:
+
+https://www.azlyrics.com/lyrics/youngthug/constantlyhating.html
+
+count the n words and put them side by side then md5sum it
+
+ie, hellohellohellohello >> md5sum hellohellohellohello
+
+it's the password of ssh

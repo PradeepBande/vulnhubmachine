@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /dripisreal.txt
+Disallow: /etc/dripispowerful.html
